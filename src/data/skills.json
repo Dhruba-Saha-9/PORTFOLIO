@@ -1,0 +1,138 @@
+{
+  "technical": {
+    "frontend": [
+      {
+        "name": "React.js",
+        "level": 85,
+        "category": "Frontend Framework",
+        "experience": "2 years"
+      },
+      {
+        "name": "JavaScript",
+        "level": 80,
+        "category": "Language",
+        "experience": "2 years"
+      },
+      {
+        "name": "HTML5",
+        "level": 90,
+        "category": "Markup",
+        "experience": "3 years"
+      },
+      {
+        "name": "CSS3",
+        "level": 85,
+        "category": "Styling",
+        "experience": "3 years"
+      },
+      {
+        "name": "Node.js",
+        "level": 80,
+        "category": "Runtime",
+        "experience": "2 years"
+      }
+    ],
+    "backend": [
+      {
+        "name": "Python",
+        "level": 95,
+        "category": "Language",
+        "experience": "3 years"
+      },
+      {
+        "name": "Flask",
+        "level": 90,
+        "category": "Web Framework",
+        "experience": "2 years"
+      },
+      {
+        "name": "Express.js",
+        "level": 80,
+        "category": "Web Framework",
+        "experience": "2 years"
+      },
+      {
+        "name": "MySQL",
+        "level": 85,
+        "category": "Database",
+        "experience": "2 years"
+      },
+      {
+        "name": "MongoDB",
+        "level": 80,
+        "category": "Database",
+        "experience": "2 years"
+      },
+      {
+        "name": "C/C++",
+        "level": 85,
+        "category": "Language",
+        "experience": "3 years"
+      },
+      {
+        "name": "Java",
+        "level": 75,
+        "category": "Language",
+        "experience": "2 years"
+      }
+    ],
+    "tools": [
+      {
+        "name": "TensorFlow",
+        "level": 85,
+        "category": "ML Framework",
+        "experience": "2 years"
+      },
+      {
+        "name": "scikit-learn",
+        "level": 80,
+        "category": "ML Library",
+        "experience": "2 years"
+      },
+      {
+        "name": "Git",
+        "level": 90,
+        "category": "Version Control",
+        "experience": "3 years"
+      },
+      {
+        "name": "Data Structures & Algorithms",
+        "level": 85,
+        "category": "Computer Science",
+        "experience": "3 years"
+      },
+      {
+        "name": "Machine Learning",
+        "level": 80,
+        "category": "AI/ML",
+        "experience": "2 years"
+      }
+    ]
+  },
+  "soft": [
+    {
+      "name": "Problem Solving",
+      "description": "Analytical thinking and creative solutions to complex technical challenges"
+    },
+    {
+      "name": "Team Leadership",
+      "description": "Experience leading development teams and mentoring junior developers"
+    },
+    {
+      "name": "Communication",
+      "description": "Clear technical communication with both technical and non-technical stakeholders"
+    },
+    {
+      "name": "Project Management",
+      "description": "Agile methodologies, sprint planning, and delivering projects on time"
+    },
+    {
+      "name": "User Experience",
+      "description": "Understanding user needs and translating them into intuitive interfaces"
+    },
+    {
+      "name": "Continuous Learning",
+      "description": "Staying updated with latest technologies and best practices"
+    }
+  ]
+}

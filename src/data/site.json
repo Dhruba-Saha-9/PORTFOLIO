@@ -1,0 +1,42 @@
+{
+  "personal": {
+    "name": "Dhruba Saha",
+    "title": "Full Stack Developer & AI Enthusiast",
+    "shortBio": "Adaptable and results-oriented developer with expertise in modern web technologies and AI/ML",
+    "email": "dhrubasaha204@gmail.com",
+    "phone": "+91 764 1014694",
+    "location": "Chennai, India",
+    "website": "https://dhrubasaha.dev",
+    "resumeUrl": "/resume/my_resume.pdf",
+    "photo": "/placeholder.svg"
+  },
+  "bio": {
+    "longDescription": "I'm an adaptable and results-oriented individual with a strong work ethic and a proven ability to deliver high-impact solutions across diverse technical domains. Currently pursuing B.Tech in Robotics at Satyabama Institute of Science and Technology, I specialize in full-stack development, AI/ML, and modern web technologies. Quick to learn and comfortable taking ownership of complex tasks, with a focus on solving real-world problems and driving continuous improvement.",
+    "highlights": [
+      "B.Tech in Robotics (2022-2026) with 7.68 CGPA",
+      "Expert in Python, Flask, React.js, and AI/ML technologies",
+      "Built intelligent systems for event management and smart farming",
+      "Certified in Data Analytics and Geospatial Technologies",
+      "Strong foundation in algorithms and data structures"
+    ]
+  },
+  "social": {
+    "github": "https://github.com/dhrubasaha",
+    "linkedin": "https://linkedin.com/in/dhrubasaha",
+    "leetcode": "https://leetcode.com/dhrubasaha",
+    "email": "mailto:dhrubasaha204@gmail.com"
+  },
+  "hobbies": [
+    "Machine Learning Research",
+    "Open Source Contributing", 
+    "Competitive Programming",
+    "Reading Tech Papers",
+    "Problem Solving",
+    "AI/ML Projects"
+  ],
+  "seo": {
+    "title": "Dhruba Saha - Full Stack Developer & AI Enthusiast",
+    "description": "Full Stack Developer specializing in Python, React, AI/ML, and modern web technologies. Building intelligent solutions for real-world problems.",
+    "keywords": ["Full Stack Developer", "Python Developer", "AI/ML", "React", "Web Development", "Machine Learning", "Robotics"]
+  }
+}

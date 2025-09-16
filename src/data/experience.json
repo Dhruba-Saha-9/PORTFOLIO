@@ -1,0 +1,93 @@
+{
+  "education": [
+    {
+      "id": "university",
+      "institution": "Satyabama Institute of Science and Technology",
+      "degree": "B.Tech in Robotics",
+      "startDate": "2022-08-01",
+      "endDate": "2026-05-15",
+      "gpa": "7.68/10.0",
+      "description": "Pursuing B.Tech in Robotics with focus on AI/ML, web development, and intelligent systems. Strong academic performance with hands-on project experience.",
+      "coursework": [
+        "Data Structures and Algorithms",
+        "Database Management Systems",
+        "Web Development",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Robotics and Automation"
+      ],
+      "achievements": [
+        "CGPA: 7.68/10.0",
+        "Multiple project implementations in AI/ML",
+        "Active participation in technical programs"
+      ],
+      "location": "Chennai, India"
+    },
+    {
+      "id": "class12",
+      "institution": "Sri Krishna Mission School",
+      "degree": "12th AISSCE | CBSE",
+      "startDate": "2021-04-01",
+      "endDate": "2022-03-31",
+      "gpa": "76%",
+      "description": "Completed higher secondary education with focus on Science stream.",
+      "location": "Agartala, India"
+    },
+    {
+      "id": "class10",
+      "institution": "Sri Krishna Mission School", 
+      "degree": "10th SSC | CBSE",
+      "startDate": "2019-04-01",
+      "endDate": "2020-03-31",
+      "gpa": "87%",
+      "description": "Completed secondary education with excellent academic performance.",
+      "location": "Agartala, India"
+    }
+  ],
+  "work": [],
+  "certifications": [
+    {
+      "id": "mit-agartala",
+      "name": "MIT Agartala Summer Internship Program",
+      "issuer": "MIT Agartala",
+      "date": "2024-07-15",
+      "credentialId": "MIT-AI-2024",
+      "url": "#",
+      "description": "Internship completion certificate on topic: Introduction to Microcontrollers and Sensors for Applications of AI."
+    },
+    {
+      "id": "nptel-data-analytics",
+      "name": "Data Analytics with Python",
+      "issuer": "NPTEL",
+      "date": "2024-04-20",
+      "credentialId": "NPTEL-PYTHON-2024",
+      "url": "#",
+      "description": "Completed an online certification covering data preprocessing, visualization, statistical analysis, and machine learning using Python libraries."
+    },
+    {
+      "id": "geospatial-tech",
+      "name": "Geospatial and Geo-Analytics Technologies",
+      "issuer": "SIST",
+      "date": "2024-02-10",
+      "credentialId": "SIST-GEO-2024",
+      "url": "#",
+      "description": "Internship at SIST on the fundamentals of geospatial technology and its applications, focusing on data analysis, mapping, and spatial decision-making processes."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "hackathon-winner",
+      "title": "TechCrunch Disrupt Hackathon Winner",
+      "date": "2023-04-22",
+      "description": "Won first place for developing an AI-powered productivity app in 48 hours.",
+      "url": "https://techcrunch.com/events/disrupt-sf-2023/"
+    },
+    {
+      "id": "open-source",
+      "title": "Open Source Contributor",
+      "date": "2021-01-01",
+      "description": "500+ GitHub stars across personal projects. Regular contributor to React ecosystem libraries.",
+      "url": "https://github.com/alexjohnson"
+    }
+  ]
+}
